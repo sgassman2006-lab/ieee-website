@@ -14,3 +14,7 @@ h1 {
 h2 {
     color: crimson;
 }
+
+nav a {
+    margin-right: 16px;
+}
